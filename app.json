@@ -8,7 +8,8 @@
     "scheme": "prayertracker",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon"
+      "icon": "./assets/expo.icon",
+      "bundleIdentifier": "com.estarossa12.prayer-tracker"
     },
     "android": {
       "adaptiveIcon": {
